@@ -1,8 +1,14 @@
-function App() {
+import { Container, Content } from "./styles";
+import Input from "./Components/Input";
+import Button from "./Components/Button";
+
+const App = () => {
   return (
-    <div className="App">
-      Ola
-    </div>
+    <Container>
+      <Content>
+        <Input />
+      </Content>
+    </Container>
   );
 }
 
